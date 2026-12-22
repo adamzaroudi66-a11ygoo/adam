@@ -1,0 +1,6 @@
+{
+  "name": "Adam Agricole Kenitra",
+  "description": "Precision irrigation, certified nursery stock, crop nutrition, and orchard machinery serving farmers across Kénitra and Morocco's Gharb plain.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

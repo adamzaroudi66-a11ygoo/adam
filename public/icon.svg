@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Adam Agricole Kenitra">
+  <rect width="512" height="512" fill="#141D17"/>
+  <rect x="44" y="44" width="424" height="424" fill="none" stroke="#C49844" stroke-width="6"/>
+  <path d="M256 122 L352 380 M256 122 L160 380 M196 292 L316 292" fill="none" stroke="#F7F6F2" stroke-width="26" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M256 168 C294 202 318 232 326 266 C288 266 256 244 256 196 C256 244 224 266 186 266 C194 232 218 202 256 168 Z" fill="#3C9A67"/>
+</svg>
